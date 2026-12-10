@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#24483e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="韓文學習">
+<meta name="description" content="個人韓文翻譯與單字學習工具">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<title>韓文學習</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC",sans-serif;background:#f6f5f1;color:#23332d}body{display:flex;flex-direction:column}.top{flex:0 0 auto;min-height:45px;padding:8px max(14px,env(safe-area-inset-left));display:flex;align-items:center;justify-content:space-between;gap:12px;background:#24483e;color:#fff;font-size:14px}.top strong{font-size:16px}.top span{opacity:.9}.app{width:100%;height:calc(100dvh - 45px);border:0;flex:1;background:#f6f5f1}.help{display:none}@media (display-mode:standalone){.top{display:none}.app{height:100dvh}}
+</style>
+</head>
+<body>
+<div class="top"><strong>韓文學習</strong><span>翻譯・逐詞解析・單字卡</span></div>
+<iframe class="app" title="韓文學習程式" src="https://script.google.com/macros/s/AKfycbz9EQ5XtGCDyzfEyynMN3vFsrpVBH03MxZodeUJIHVwvfbkaNRfGIQZ6F9983GA5WFRcg/exec" allow="clipboard-read; clipboard-write"></iframe>
+<noscript>請啟用 JavaScript 並保持網路連線使用韓文學習程式。</noscript>
+<script>if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));</script>
+</body></html>
